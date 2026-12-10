@@ -1,0 +1,12 @@
+id,content,source
+S1,public holidays and half days,"Python package holidays (Turkey), version 0.110"
+S2,bridge days 2024 (Ramazan 8-9 Apr; Kurban 20-21 Jun),https://www.capital.com.tr/haberler/tum-haberler/idari-yazisi-gonderildi-kamuda-bayram-tatili-9-gun ; https://www.cnnturk.com/turkiye/kurban-bayrami-tatili-kac-gun-9-gun-bayram-tatili-kimleri-kapsiyor-2120550
+S3,bridge days 2023 (Kurban 26-27 Jun),https://www.cnnturk.com/turkiye/tam-9-gun-bayram-tatili-ve-yillik-izin-bu-detaylara-dikkat-2015644
+S4,MEB 2022-23 calendar and earthquake closure,https://www.cumhuriyet.com.tr/egitim/okullar-ne-zaman-kapanacak-2023-yaz-tatili-ne-zaman-basliyor-2023-2024-okullar-ne-zaman-acilacak-2083585 ; https://www.meb.gov.tr/education-has-been-suspended-until-march-1-in-10-provinces-affected-by-the-earthquake/haber/29029/minister.php
+S5,MEB 2023-24 calendar,https://meb.gov.tr/2023-2024-egitim-ogretim-yilina-ait-calisma-takvimi-aciklandi/haber/30337/tr ; https://kirklareli.meb.gov.tr/meb_iys_dosyalar/2023_08/18101216_2023-2024_CalYYma_Takvimi.pdf
+S6,free transport Ramazan Bayramı 2023,https://www.birgun.net/haber/istanbul-da-toplu-ulasim-bayramda-ucretsiz-olacak-430090
+S7,free transport 28-29 Oct 2023,https://www.cnnturk.com/yasam/istanbulda-bugun-toplu-tasima-bedava-mi-kaca-kadar-29-ekimde-otobus-metrobus-metro-ve-marmaray-ucretsiz-mi-2056147
+S8,free transport Ramazan Bayramı 2024,https://www.milliyet.com.tr/galeri/arefe-gunu-ve-bayramda-toplu-tasima-ucretsiz-mi-bayram-tatilinde-otobus-metrobus-metro-tramvay-marmaray-ucretsiz-mi-bedava-mi-olacak-7110219
+S9,free transport 29 May 2024,https://www.sozcu.com.tr/istanbulkart-t1378
+S10,Kurban Bayramı 2024 measures,https://www.milliyet.com.tr/galeri/bayramda-toplu-ulasim-ucretsiz-mi-olacak-kurban-bayraminda-otobus-metro-metrobus-vapur-marmaray-ucretsiz-mi-ucretli-mi-ibb-duyurdu-7137915
+S11,free transport 9 Sep 2024,https://www.haber7.com/guncel/haber/3457653-ibb-duyurdu-toplu-ulasim-ucretsiz-olacak
