@@ -1,0 +1,7 @@
+# holidays is pinned: a newer release can change the calendar table.
+pandas>=2.0
+numpy
+requests
+holidays==0.110
+matplotlib
+tabulate
