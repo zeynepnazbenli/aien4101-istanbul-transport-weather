@@ -37,12 +37,16 @@ WEATHER_VARS = [
     "wind_speed_10m", "relative_humidity_2m", "weather_code",
 ]
 # central: the point named in the proposal; the API returns the nearest grid cell
-# (41.019 N, 29.016 E). check_asian: Kartal/Pendik side, a different grid cell
-# (40.949 N, 29.231 E) used only as a robustness check.
-# Note: 40.99 N, 29.03 E (Kadıköy) falls in the SAME grid cell as the central point.
+# (41.019 N, 29.016 E, cell centre on the Üsküdar shore of the Bosphorus).
+# Two robustness checks in other grid cells:
+#   check_asian    Kartal/Pendik  -> cell 40.949 N, 29.231 E
+#   check_european Bakırköy       -> cell 41.019 N, 28.887 E
+# Note: 40.99 N, 29.03 E (Kadıköy) and 41.07 N, 28.99 E (Mecidiyeköy) fall in the SAME
+# grid cell as the central point, so they cannot serve as checks.
 WEATHER_POINTS = {
     "central": (41.01, 28.98),
     "check_asian": (40.90, 29.19),
+    "check_european": (40.98, 28.87),
 }
 TIMEZONE = "Europe/Istanbul"  # UTC+3 all year since 2016, no daylight saving time
 
