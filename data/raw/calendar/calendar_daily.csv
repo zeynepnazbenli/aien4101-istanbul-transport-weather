@@ -177,10 +177,10 @@ date,weekday,is_weekend,public_holiday,public_holiday_name,half_day_holiday,half
 2023-06-25,Sunday,True,False,,False,,False,,True,"summer holiday 2023 (last school day 16 Jun, first 11 Sep)",
 2023-06-26,Monday,False,False,,False,,True,Kurban Bayramı 2023 idari izin,True,"summer holiday 2023 (last school day 16 Jun, first 11 Sep)",
 2023-06-27,Tuesday,False,False,,True,Kurban Bayramı (saat 13.00'ten),True,"Kurban Bayramı 2023 idari izin (arife, half day from 13:00)",True,"summer holiday 2023 (last school day 16 Jun, first 11 Sep)",
-2023-06-28,Wednesday,False,True,Kurban Bayramı,False,,False,,True,"summer holiday 2023 (last school day 16 Jun, first 11 Sep)",
-2023-06-29,Thursday,False,True,Kurban Bayramı,False,,False,,True,"summer holiday 2023 (last school day 16 Jun, first 11 Sep)",
-2023-06-30,Friday,False,True,Kurban Bayramı,False,,False,,True,"summer holiday 2023 (last school day 16 Jun, first 11 Sep)",
-2023-07-01,Saturday,True,True,Kurban Bayramı,False,,False,,True,"summer holiday 2023 (last school day 16 Jun, first 11 Sep)",
+2023-06-28,Wednesday,False,True,Kurban Bayramı,False,,False,,True,"summer holiday 2023 (last school day 16 Jun, first 11 Sep)",free_transport
+2023-06-29,Thursday,False,True,Kurban Bayramı,False,,False,,True,"summer holiday 2023 (last school day 16 Jun, first 11 Sep)",free_transport
+2023-06-30,Friday,False,True,Kurban Bayramı,False,,False,,True,"summer holiday 2023 (last school day 16 Jun, first 11 Sep)",free_transport
+2023-07-01,Saturday,True,True,Kurban Bayramı,False,,False,,True,"summer holiday 2023 (last school day 16 Jun, first 11 Sep)",free_transport
 2023-07-02,Sunday,True,False,,False,,False,,True,"summer holiday 2023 (last school day 16 Jun, first 11 Sep)",
 2023-07-03,Monday,False,False,,False,,False,,True,"summer holiday 2023 (last school day 16 Jun, first 11 Sep)",
 2023-07-04,Tuesday,False,False,,False,,False,,True,"summer holiday 2023 (last school day 16 Jun, first 11 Sep)",
@@ -485,7 +485,7 @@ date,weekday,is_weekend,public_holiday,public_holiday_name,half_day_holiday,half
 2024-04-28,Sunday,True,False,,False,,False,,False,,
 2024-04-29,Monday,False,False,,False,,False,,False,,
 2024-04-30,Tuesday,False,False,,False,,False,,False,,
-2024-05-01,Wednesday,False,True,Emek ve Dayanışma Günü,False,,False,,False,,
+2024-05-01,Wednesday,False,True,Emek ve Dayanışma Günü,False,,False,,False,,free_transport
 2024-05-02,Thursday,False,False,,False,,False,,False,,
 2024-05-03,Friday,False,False,,False,,False,,False,,
 2024-05-04,Saturday,True,False,,False,,False,,False,,
@@ -531,10 +531,10 @@ date,weekday,is_weekend,public_holiday,public_holiday_name,half_day_holiday,half
 2024-06-13,Thursday,False,False,,False,,False,,False,,
 2024-06-14,Friday,False,False,,False,,False,,False,,
 2024-06-15,Saturday,True,False,,True,Kurban Bayramı (saat 13.00'ten),False,,True,"summer holiday 2024 (last school day 14 Jun, first 9 Sep)",
-2024-06-16,Sunday,True,True,Kurban Bayramı,False,,False,,True,"summer holiday 2024 (last school day 14 Jun, first 9 Sep)",free_transport_check
-2024-06-17,Monday,False,True,Kurban Bayramı,False,,False,,True,"summer holiday 2024 (last school day 14 Jun, first 9 Sep)",
-2024-06-18,Tuesday,False,True,Kurban Bayramı,False,,False,,True,"summer holiday 2024 (last school day 14 Jun, first 9 Sep)",
-2024-06-19,Wednesday,False,True,Kurban Bayramı,False,,False,,True,"summer holiday 2024 (last school day 14 Jun, first 9 Sep)",
+2024-06-16,Sunday,True,True,Kurban Bayramı,False,,False,,True,"summer holiday 2024 (last school day 14 Jun, first 9 Sep)",free_transport
+2024-06-17,Monday,False,True,Kurban Bayramı,False,,False,,True,"summer holiday 2024 (last school day 14 Jun, first 9 Sep)",free_transport
+2024-06-18,Tuesday,False,True,Kurban Bayramı,False,,False,,True,"summer holiday 2024 (last school day 14 Jun, first 9 Sep)",free_transport
+2024-06-19,Wednesday,False,True,Kurban Bayramı,False,,False,,True,"summer holiday 2024 (last school day 14 Jun, first 9 Sep)",free_transport
 2024-06-20,Thursday,False,False,,False,,True,Kurban Bayramı 2024 idari izin,True,"summer holiday 2024 (last school day 14 Jun, first 9 Sep)",
 2024-06-21,Friday,False,False,,False,,True,Kurban Bayramı 2024 idari izin,True,"summer holiday 2024 (last school day 14 Jun, first 9 Sep)",
 2024-06-22,Saturday,True,False,,False,,False,,True,"summer holiday 2024 (last school day 14 Jun, first 9 Sep)",

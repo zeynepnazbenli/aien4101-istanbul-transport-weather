@@ -45,18 +45,27 @@ SPECIAL_EVENTS = [
     ("2023-04-21", "free_transport", "Ramazan Bayramı: İBB transport free for personalised İstanbulkart (21-23 Apr)", "S6"),
     ("2023-04-22", "free_transport", "Ramazan Bayramı: İBB transport free for personalised İstanbulkart", "S6"),
     ("2023-04-23", "free_transport", "Ramazan Bayramı + 23 Nisan: İBB transport free for personalised İstanbulkart", "S6"),
-    ("2023-05-14", "election", "general and presidential elections (check İBB announcement for free transport)", "-"),
-    ("2023-05-28", "election", "presidential run-off (check İBB announcement for free transport)", "-"),
+    ("2023-05-14", "election", "general and presidential elections; no İBB free-transport announcement found, metro hours extended", "S14"),
+    ("2023-05-28", "election", "presidential run-off; no İBB free-transport announcement found", "-"),
+    ("2023-06-28", "free_transport", "Kurban Bayramı: İBB transport free (28 Jun - 1 Jul)", "S12"),
+    ("2023-06-29", "free_transport", "Kurban Bayramı: İBB transport free", "S12"),
+    ("2023-06-30", "free_transport", "Kurban Bayramı: İBB transport free", "S12"),
+    ("2023-07-01", "free_transport", "Kurban Bayramı: İBB transport free", "S12"),
     ("2023-10-28", "free_transport", "Republic Day eve, 100th anniversary: transport free 28-29 Oct", "S7"),
     ("2023-10-29", "free_transport", "Republic Day, 100th anniversary: transport free", "S7"),
-    ("2024-03-31", "election", "local elections (check İBB announcement for free transport)", "-"),
+    ("2024-03-31", "election", "local elections; no İBB free-transport announcement found", "-"),
     ("2024-04-10", "free_transport", "Ramazan Bayramı: İBB transport free for personalised İstanbulkart (10-12 Apr)", "S8"),
     ("2024-04-11", "free_transport", "Ramazan Bayramı: İBB transport free for personalised İstanbulkart", "S8"),
     ("2024-04-12", "free_transport", "Ramazan Bayramı: İBB transport free for personalised İstanbulkart", "S8"),
+    ("2024-05-01", "free_transport", "1 May: İBB transport free for personalised İstanbulkart", "S13"),
     ("2024-05-29", "free_transport", "Anniversary of the conquest of Istanbul: İBB transport free (Marmaray not free)", "S9"),
-    ("2024-06-16", "free_transport_check", "Kurban Bayramı 16-19 Jun: İBB announced holiday measures; check if free", "S10"),
+    ("2024-06-16", "free_transport", "Kurban Bayramı: İBB transport free for personalised İstanbulkart (16-19 Jun)", "S10"),
+    ("2024-06-17", "free_transport", "Kurban Bayramı: İBB transport free for personalised İstanbulkart", "S10"),
+    ("2024-06-18", "free_transport", "Kurban Bayramı: İBB transport free for personalised İstanbulkart", "S10"),
+    ("2024-06-19", "free_transport", "Kurban Bayramı: İBB transport free for personalised İstanbulkart", "S10"),
     ("2024-09-09", "free_transport", "first school day 2024-25: İBB transport free 06:00-16:00", "S11"),
 ]
+# Not checked: other national days (e.g. 19 May, 15 July, 29 May 2023) may also have had free transport.
 
 SOURCES = {
     "S1": ("public holidays and half days", "Python package holidays (Turkey), version " + holidays.__version__),
@@ -74,9 +83,12 @@ SOURCES = {
     "S6": ("free transport Ramazan Bayramı 2023", "https://www.birgun.net/haber/istanbul-da-toplu-ulasim-bayramda-ucretsiz-olacak-430090"),
     "S7": ("free transport 28-29 Oct 2023", "https://www.cnnturk.com/yasam/istanbulda-bugun-toplu-tasima-bedava-mi-kaca-kadar-29-ekimde-otobus-metrobus-metro-ve-marmaray-ucretsiz-mi-2056147"),
     "S8": ("free transport Ramazan Bayramı 2024", "https://www.milliyet.com.tr/galeri/arefe-gunu-ve-bayramda-toplu-tasima-ucretsiz-mi-bayram-tatilinde-otobus-metrobus-metro-tramvay-marmaray-ucretsiz-mi-bedava-mi-olacak-7110219"),
-    "S9": ("free transport 29 May 2024", "https://www.sozcu.com.tr/istanbulkart-t1378"),
-    "S10": ("Kurban Bayramı 2024 measures", "https://www.milliyet.com.tr/galeri/bayramda-toplu-ulasim-ucretsiz-mi-olacak-kurban-bayraminda-otobus-metro-metrobus-vapur-marmaray-ucretsiz-mi-ucretli-mi-ibb-duyurdu-7137915"),
+    "S9": ("free transport 29 May 2024", "https://www.ntv.com.tr/turkiye/bugun-toplu-tasima-otobus-metro-metrobus-marmaray-ucretsiz-mi-ibbden-toplu-tasima-aciklamasi,tj5bUwDIjkyGGEdyXQgFTg"),
+    "S10": ("free transport Kurban Bayramı 2024 (16-19 Jun)", "https://www.birgun.net/haber/ibb-bayram-tedbirlerini-duyurdu-toplu-ulasim-ucretsiz-olacak-535455"),
     "S11": ("free transport 9 Sep 2024", "https://www.haber7.com/guncel/haber/3457653-ibb-duyurdu-toplu-ulasim-ucretsiz-olacak"),
+    "S12": ("free transport Kurban Bayramı 2023 (until 1 Jul)", "https://www.sozcu.com.tr/bayramda-toplu-tasima-ucretsiz-mi-otobus-marmaray-metro-ucretsiz-mi-wp7727705"),
+    "S13": ("free transport 1 May 2024", "https://www.ntv.com.tr/turkiye/valilik-yasaklamisti-ibbdentoplu-ulasim-seferlerine-1-mayis-duzenlemesi,uPlFaVmkoESn5Qey-PjK1w"),
+    "S14": ("election night 14 May 2023: extended metro hours", "https://www.hurriyet.com.tr/haberleri/istanbul-metro-hatlari"),
 }
 
 
