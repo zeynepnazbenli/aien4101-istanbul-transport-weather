@@ -1,6 +1,7 @@
 """Download hourly historical weather for Istanbul from the Open-Meteo archive API.
 
-* One request per month and point (21 months x 2 points = 42 small requests, 1.5 s apart).
+* One request per month and point (21 months x 3 points = 63 small requests, 1.5 s apart).
+  Months already downloaded are skipped, so a re-run only fetches what is missing.
 * Every API answer is saved unchanged as JSON in data/raw/weather/<point>/<YYYY-MM>.json.
 * The months are combined into data/raw/weather/weather_hourly_<point>.csv (local time,
   Europe/Istanbul = UTC+3 all year, so there are no daylight-saving gaps or duplicate hours).
@@ -60,7 +61,7 @@ def main():
                              "utc_offset_s": data["utc_offset_seconds"], "hours": len(h),
                              "expected_hours": expected,
                              "missing_values": int(h[WEATHER_VARS].isna().sum().sum()),
-                             "file": str(path.relative_to(RAW_WEATHER))})
+                             "file": path.relative_to(RAW_WEATHER).as_posix()})  # same on Windows and macOS
             frames.append(h)
         df = pd.concat(frames, ignore_index=True)
         df.insert(0, "date", df["time"].str[:10])
