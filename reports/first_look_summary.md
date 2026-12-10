@@ -120,7 +120,8 @@ Rows where product_kind and the first word of transaction_type_desc disagree: 61
 
 * central: 15,336 hours (expected 15,336), missing values 0, duplicate hours 0, grid cell 41.01933 N 29.015692 E, 36.0 m; temperature -2.9 to 38.7 °C; hours with precipitation > 0: 2,126; hours with snowfall > 0: 59
 * check_asian: 15,336 hours (expected 15,336), missing values 0, duplicate hours 0, grid cell 40.94903 N 29.23077 E, 74.0 m; temperature -3.0 to 40.2 °C; hours with precipitation > 0: 2,310; hours with snowfall > 0: 98
+* check_european: 15,336 hours (expected 15,336), missing values 0, duplicate hours 0, grid cell 41.01933 N 28.887304 E, 29.0 m; temperature -2.9 to 38.2 °C; hours with precipitation > 0: 2,056; hours with snowfall > 0: 59
 
 ## 7. Calendar
 
-639 days; public holidays 26, half days 5, bridge days 6, school-holiday days 245, days with a special event 15.
+639 days; public holidays 26, half days 5, bridge days 6, school-holiday days 245, days with a special event 23.
