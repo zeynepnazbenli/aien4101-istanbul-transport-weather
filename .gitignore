@@ -1,0 +1,8 @@
+# raw İBB files are 1.3-1.8 GB each (about 30 GB in total): not in Git.
+# They can be downloaded again with data_collection/01_download_ibb.py; manifest.csv keeps size and SHA-256.
+data/raw/ibb/*.csv
+!data/raw/ibb/manifest.csv
+data/raw/ibb/*.part
+data/interim/ibb_agg_by_month/
+__pycache__/
+.ipynb_checkpoints/

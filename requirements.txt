@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy
+requests
+holidays>=0.50
+matplotlib
+tabulate
