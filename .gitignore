@@ -6,3 +6,5 @@ data/raw/ibb/*.part
 data/interim/ibb_agg_by_month/
 __pycache__/
 .ipynb_checkpoints/
+.venv/
+venv/
