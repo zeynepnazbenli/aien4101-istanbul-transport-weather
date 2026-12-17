@@ -5,3 +5,4 @@ requests
 holidays==0.110
 matplotlib
 tabulate
+jupyter

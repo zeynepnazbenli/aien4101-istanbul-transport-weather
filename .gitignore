@@ -8,3 +8,4 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 venv/
+data/raw/ibb/*.7z
