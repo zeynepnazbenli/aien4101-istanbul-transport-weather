@@ -1,0 +1,53 @@
+group,effect,pct,low,high,n days,significant
+city,public holiday,-8.29,-17.31,1.72,24.0,False
+city,half-day holiday (afternoon),-4.28,-18.07,11.84,5.0,False
+city,bridge day,-28.11,-33.92,-21.79,6.0,True
+city,school holiday,-8.2,-10.08,-6.28,206.0,True
+city,free-transport day,-3.66,-15.0,9.19,18.0,False
+city,election day,-32.45,-40.47,-23.36,3.0,True
+city,rainy hour (≥ 0.1 mm),-5.7,-7.31,-4.06,,True
+city,"heavy rain (≥ 2 mm/h, extra)",-2.96,-6.9,1.14,,False
+city,snow in the hour,-11.98,-17.55,-6.05,,True
+city,per °C below 18 °C,-1.06,-1.3,-0.82,,True
+city,per °C above 18 °C,-1.12,-1.34,-0.89,,True
+city,per km/h of wind,-0.18,-0.25,-0.11,,True
+city,year 2024 vs 2023,5.79,4.31,7.29,,True
+road,public holiday,-12.0,-21.69,-1.11,24.0,True
+road,half-day holiday (afternoon),-3.81,-17.01,11.48,5.0,False
+road,bridge day,-29.22,-34.49,-23.53,6.0,True
+road,school holiday,-9.13,-10.87,-7.35,206.0,True
+road,free-transport day,-3.91,-15.76,9.62,18.0,False
+road,election day,-31.25,-37.5,-24.38,3.0,True
+road,rainy hour (≥ 0.1 mm),-5.58,-7.14,-3.99,,True
+road,"heavy rain (≥ 2 mm/h, extra)",-3.1,-7.04,1.01,,False
+road,snow in the hour,-14.11,-19.89,-7.91,,True
+road,per °C below 18 °C,-0.98,-1.2,-0.76,,True
+road,per °C above 18 °C,-1.16,-1.37,-0.94,,True
+road,per km/h of wind,-0.17,-0.24,-0.1,,True
+road,year 2024 vs 2023,3.45,2.07,4.86,,True
+rail,public holiday,-7.01,-15.35,2.14,24.0,False
+rail,half-day holiday (afternoon),-4.37,-19.07,12.99,5.0,False
+rail,bridge day,-28.4,-34.9,-21.25,6.0,True
+rail,school holiday,-7.49,-9.53,-5.4,206.0,True
+rail,free-transport day,-5.8,-16.96,6.87,18.0,False
+rail,election day,-33.38,-43.25,-21.8,3.0,True
+rail,rainy hour (≥ 0.1 mm),-5.14,-6.77,-3.49,,True
+rail,"heavy rain (≥ 2 mm/h, extra)",-2.28,-5.99,1.57,,False
+rail,snow in the hour,-8.36,-13.42,-3.0,,True
+rail,per °C below 18 °C,-1.01,-1.25,-0.77,,True
+rail,per °C above 18 °C,-1.18,-1.41,-0.95,,True
+rail,per km/h of wind,-0.18,-0.25,-0.11,,True
+rail,year 2024 vs 2023,9.49,7.86,11.15,,True
+sea,public holiday,31.56,22.81,40.94,24.0,True
+sea,half-day holiday (afternoon),-7.92,-26.94,16.05,5.0,False
+sea,bridge day,-4.18,-12.98,5.5,6.0,False
+sea,school holiday,1.23,-3.96,6.7,206.0,False
+sea,free-transport day,6.08,-7.57,21.76,18.0,False
+sea,election day,-43.79,-53.77,-31.64,3.0,True
+sea,rainy hour (≥ 0.1 mm),-18.77,-22.6,-14.75,,True
+sea,"heavy rain (≥ 2 mm/h, extra)",-14.78,-25.4,-2.64,,True
+sea,snow in the hour,-32.11,-48.07,-11.26,,True
+sea,per °C below 18 °C,-3.33,-3.98,-2.67,,True
+sea,per °C above 18 °C,-0.63,-1.2,-0.06,,True
+sea,per km/h of wind,-0.92,-1.26,-0.59,,True
+sea,year 2024 vs 2023,-0.84,-3.38,1.76,,False

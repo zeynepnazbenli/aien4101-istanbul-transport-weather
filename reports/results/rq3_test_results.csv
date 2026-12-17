@@ -1,0 +1,25 @@
+target,model,MAE,RMSE,WAPE (%)
+city,Baseline (a): same hour last week,31026.83,69572.12,10.72
+city,Baseline (b): mean of hour × weekday,38244.14,62835.47,13.21
+city,Linear regression (calendar + lag),27111.26,60002.25,9.36
+city,Gradient boosting (calendar + lag),23701.33,43100.65,8.19
+city,Linear regression (calendar + lag + weather),27169.23,59777.94,9.38
+city,Gradient boosting (calendar + lag + weather),23062.3,43054.47,7.97
+road,Baseline (a): same hour last week,16549.5,38436.31,10.74
+road,Baseline (b): mean of hour × weekday,20671.37,34904.28,13.41
+road,Linear regression (calendar + lag),13938.27,31683.12,9.04
+road,Gradient boosting (calendar + lag),11945.02,22469.28,7.75
+road,Linear regression (calendar + lag + weather),13974.86,31646.37,9.07
+road,Gradient boosting (calendar + lag + weather),11762.36,22906.35,7.63
+rail,Baseline (a): same hour last week,14023.64,31383.72,11.03
+rail,Baseline (b): mean of hour × weekday,17699.41,28711.75,13.92
+rail,Linear regression (calendar + lag),14186.31,29064.75,11.16
+rail,Gradient boosting (calendar + lag),11923.99,23660.42,9.38
+rail,Linear regression (calendar + lag + weather),13992.04,28957.98,11.01
+rail,Gradient boosting (calendar + lag + weather),12021.49,24605.38,9.46
+sea,Baseline (a): same hour last week,2117.87,4712.44,25.62
+sea,Baseline (b): mean of hour × weekday,1689.34,3543.43,20.43
+sea,Linear regression (calendar + lag),1664.41,3321.29,20.13
+sea,Gradient boosting (calendar + lag),1468.23,2909.23,17.76
+sea,Linear regression (calendar + lag + weather),1615.23,3239.46,19.54
+sea,Gradient boosting (calendar + lag + weather),1253.21,2604.99,15.16

@@ -1,0 +1,5 @@
+group,rainy hours,"residual, rainy (%)","residual, dry (%)",rainy − dry (pp)
+city,1048,-2.1,4.2,-6.4
+road,1048,-1.6,4.6,-6.2
+rail,1048,-1.7,3.9,-5.6
+sea,1048,-19.2,5.2,-24.4

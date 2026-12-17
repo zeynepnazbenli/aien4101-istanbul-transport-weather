@@ -1,0 +1,5 @@
+day_type,hours,WAPE model (%),WAPE baseline (a) (%)
+holiday/event day,443.0,24.3,38.5
+ordinary weekday,2208.0,5.1,5.5
+week after a special day,1680.0,8.8,13.1
+weekend,781.0,8.1,9.6

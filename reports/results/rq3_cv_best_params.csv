@@ -1,0 +1,5 @@
+,learning_rate,max_leaf_nodes,min_samples_leaf
+city,0.1,15.0,50.0
+road,0.03,31.0,50.0
+rail,0.03,15.0,50.0
+sea,0.1,15.0,50.0
