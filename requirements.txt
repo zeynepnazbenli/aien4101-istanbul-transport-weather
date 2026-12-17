@@ -1,8 +1,9 @@
-# holidays is pinned: a newer release can change the calendar table.
+# Python 3.10 or newer.
+# holidays is pinned: a newer release can change the calendar table (0.110 needs Python 3.11; 0.107 gives the same calendar).
 pandas>=2.0
 numpy
 requests
-holidays==0.110
+holidays==0.107
 matplotlib
 tabulate
 jupyter
