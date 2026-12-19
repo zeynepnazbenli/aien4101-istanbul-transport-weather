@@ -5,6 +5,7 @@ numpy
 requests
 holidays==0.107
 matplotlib
+scipy
+scikit-learn
 tabulate
 jupyter
-scikit-learn
