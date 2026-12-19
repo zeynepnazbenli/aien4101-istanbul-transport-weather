@@ -1,0 +1,9 @@
+target,model,WAPE without weather,WAPE with weather,change (pp),relative change (%)
+city,Linear regression,9.36,9.38,0.02,0.21
+city,Gradient boosting,8.19,7.97,-0.22,-2.7
+road,Linear regression,9.04,9.07,0.02,0.26
+road,Gradient boosting,7.75,7.63,-0.12,-1.53
+rail,Linear regression,11.16,11.01,-0.15,-1.37
+rail,Gradient boosting,9.38,9.46,0.08,0.82
+sea,Linear regression,20.13,19.54,-0.59,-2.95
+sea,Gradient boosting,17.76,15.16,-2.6,-14.64

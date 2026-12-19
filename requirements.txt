@@ -7,3 +7,4 @@ holidays==0.107
 matplotlib
 tabulate
 jupyter
+scikit-learn
