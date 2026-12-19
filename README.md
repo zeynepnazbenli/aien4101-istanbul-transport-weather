@@ -27,6 +27,25 @@ python -m nbconvert --to notebook --execute --inplace notebooks/preprocessing.ip
 
 Runs the whole notebook (sections 1–2 cleaning, section 3 merge and features) on the files in the repository; the raw İBB files are not needed. It writes the cleaned tables to `data/processed/` and the preprocessing log to `docs/preprocessing_log.md`.
 
+## Analysis and learning (milestone 4)
+
+```bash
+python -m nbconvert --to notebook --execute --inplace notebooks/analysis.ipynb
+```
+
+RQ1–RQ3: descriptive statistics, regression with calendar controls, and the prediction models (about 2 minutes,
+most of it time-series cross-validation). Writes result tables to `reports/results/` and its figures to `reports/figures/`.
+
+## Visualization (milestone 5)
+
+```bash
+python -m nbconvert --to notebook --execute --inplace notebooks/visualization.ipynb
+```
+
+Run `analysis.ipynb` first: this notebook reads `reports/results/`. It makes every figure of the final report and the
+presentation in one style and saves them to `reports/figures/final/` (`figure_list.csv` says where each one is used).
+The final report is `docs/Final_Report.pdf`.
+
 ## Folders
 
 | Path | Content | In Git? |
@@ -36,9 +55,9 @@ Runs the whole notebook (sections 1–2 cleaning, section 3 merge and features) 
 | `data/raw/calendar/` | `calendar_daily.csv`, `special_events.csv`, `calendar_sources.csv` | yes |
 | `data/interim/` | aggregated İBB tables (`ibb_hour_mode.csv` is the main one) and `ibb_file_checks.csv` | yes |
 | `data/processed/` | cleaned tables: `hourly_mode.csv` and `hourly_city.csv` (final), cleaned inputs of section 3 | yes |
-| `notebooks/` | `preprocessing.ipynb`, `duplicates_check.ipynb` | yes |
-| `docs/` | data collection report (PDF), merge plan, preprocessing log | yes |
-| `reports/` | `first_look_summary.md`, `coverage_by_day.csv`, figures | yes |
+| `notebooks/` | `preprocessing.ipynb`, `duplicates_check.ipynb`, `analysis.ipynb`, `visualization.ipynb` | yes |
+| `docs/` | data collection report (PDF), merge plan, preprocessing log, final report (PDF) | yes |
+| `reports/` | `first_look_summary.md`, `coverage_by_day.csv`, `results/` (analysis tables), `figures/` and `figures/final/` (report and presentation figures) | yes |
 
 The raw İBB files are not committed. Anyone can download the identical files again with
 `01_download_ibb.py`; `manifest.csv` stores size and SHA-256 hash of every file to check this.
